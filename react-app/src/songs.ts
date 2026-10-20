@@ -11,6 +11,10 @@ export const SONGS: Song[] = [
   { date: '2026-10-14', youtubeId: 'yS2KyK3pqj4', artist: 'Matt Maltese', title: 'As the World Caves In' },
   { date: '2026-10-15', youtubeId: 'H7-7TXXnw8I', artist: 'Bad Bunny', title: 'TURiSTA' },
   { date: '2026-10-16', youtubeId: '5OsIwKHppho', artist: 'Fontaines D.C.', title: 'Tongue' },
+  { date: '2026-10-17', youtubeId: 'RrO2D_4_KUs', artist: 'Hakdo', title: 'when the devil falls in love' },
+  { date: '2026-10-18', youtubeId: 'GoLJJRIWCLU', artist: 'Radiohead', title: 'Jigsaw Falling Into Place' },
+  { date: '2026-10-19', youtubeId: 'ks_qOI0lzho', artist: 'The Cure', title: 'Lovesong' },
+
 ]
   
 export const currentSong = SONGS.reduce((latest, song) => (song.date > latest.date ? song : latest))
